@@ -3,6 +3,8 @@ CirceR
 
 [![Build Status](https://github.com/OHDSI/CirceR/workflows/R-CMD-check/badge.svg)](https://github.com/OHDSI/CirceR/actions?query=workflow%3AR-CMD-check)
 [![codecov.io](https://codecov.io/github/OHDSI/CirceR/coverage.svg?branch=main)](https://app.codecov.io/github/OHDSI/CirceR?branch=main)
+[![CRAN_Status_Badge](https://www.r-pkg.org/badges/version/CirceR)](https://cran.r-project.org/package=CirceR)
+[![CRAN_Status_Badge](https://cranlogs.r-pkg.org/badges/CirceR)](https://cran.r-project.org/package=CirceR)
 
 CirceR is part of [HADES](https://ohdsi.github.io/Hades/).
 
@@ -57,11 +59,17 @@ Getting Started
 ===============
 1. See the instructions [here](https://ohdsi.github.io/Hades/rSetup.html) for configuring your R environment, including Java.
 
-2. In R, use the following commands to download and install CirceR:
+2. In R, to install the latest stable version, install from CRAN:
+
+  ```r
+  install.packages("CirceR")
+  ```
+
+  To install the latest development version, install from GitHub:
 
   ```r
   install.packages("remotes")
-  remotes::install_github("ohdsi/CirceR")
+  remotes::install_github("ohdsi/CirceR", ref = "develop")
   ```
 
 Python Backend Support (Optional)
